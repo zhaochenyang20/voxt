@@ -1,5 +1,5 @@
 cask "voxt" do
-  version "2.1.4"
+  version "2.1.3"
   sha256 "df760280097fbe1b4a61d4366f49cff296d91089fa572230de9806a153aa4ec6"
 
   url "https://github.com/sgl-project/sglang-omni/releases/download/voxt-v#{version}/Voxt-#{version}-arm64.dmg"
