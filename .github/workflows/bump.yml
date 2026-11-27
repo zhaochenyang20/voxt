@@ -81,7 +81,7 @@ jobs:
           gh release download "$TAG" --repo "$SOURCE" --pattern "$dmg.sha256" --dir "$RUNNER_TEMP"
           script="$RUNNER_TEMP/homebrew-cask.sh"
           if ! gh api "repos/$SOURCE/contents/Voxt/scripts/homebrew-cask.sh?ref=$TAG" --jq .content > "$script.b64"; then
-            gh api "repos/$SOURCE/contents/Voxt/scripts/homebrew-cask.sh" --jq .content > "$script.b64"
+            gh api "repos/$SOURCE/contents/Voxt/scripts/homebrew-cask.sh?ref=cosekii/3043/voxt-homebrew-tap" --jq .content > "$script.b64"
           else
             :
           fi
