@@ -1,0 +1,2 @@
+# voxt
+for homebrew usage.
